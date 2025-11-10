@@ -1,0 +1,445 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Barista Cafe HTML CSS Template</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,400;0,600;0,700;1,200;1,700&display=swap" rel="stylesheet">
+            
+        <link href="{%static 'css/bootstrap.min.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/bootstrap-icons.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/vegas.min.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/tooplate-barista.css' %}" rel="stylesheet">
+        
+        <link href="{% static 'css/component_style.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/button_style.css' %}" rel="stylesheet">
+
+
+    </head>
+    
+    <body>
+                
+            <main>
+
+            <!-- ------------------------------------------------------ Navbar  ------------------------------------------------------ -->
+
+                <nav class="navbar navbar-expand-lg">                
+                    <div class="container">
+                        <img src="{% static 'images/coffee-beans.png' %}" alt="Morsel Logo" height="30" class="me-2">
+                        <a class="navbar-brand d-flex align-items-center" href="{% url 'index' %}">
+                            Morsel Restaurant
+                        </a>
+        
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+        
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-lg-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link click-scroll" href="#section_1">Home</a>
+                                </li>
+        
+                                <li class="nav-item">
+                                    <a class="nav-link click-scroll" href="#section_2">About</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link click-scroll" href="{% url 'menu' %}">Our Menu</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link click-scroll" href="#section_4">Best Events</a>
+                                </li>
+
+                                <li class="nav-item"> 
+                                    <a class="nav-link click-scroll" href="#section_5">Contact</a>
+                                </li>
+                            </ul>
+
+                            <div class="ms-lg-3">
+                                <a class="btn custom-btn custom-border-btn" href="{% url 'reservation' %}">
+                                    Reservation
+                                    <i class="bi-arrow-up-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </nav> 
+
+
+                <section class="hero-section d-flex justify-content-center align-items-center" id="section_1"> 
+                    <div>
+                        <div>
+                            <video autoplay="" loop="" muted="" class="custom-video" poster="">
+                                <source src="{% static 'videos/Restaurant.mp4' %}" type="video/mp4">
+                            </video>
+
+                            <div class="about-video-info d-flex flex-column">
+                                <h4 class="mt-auto">We Started in 2025.</h4>
+
+                                <h4>Best Restaurant in Prayagraj</h4>
+                            </div>
+                        </div>
+                    </div>  
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 col-12 mx-auto"> 
+
+                                    <div class="content">
+                                    <h1 class="title">Morsel Restaurant
+                                        <div class="aurora">
+                                        <div class="aurora__item"></div>
+                                        <div class="aurora__item"></div>
+                                        <div class="aurora__item"></div>
+                                        <div class="aurora__item"></div>
+                                    </div>
+                                    </h1>
+                                    <p class="subtitle">We serve with love </p>
+                                    </div>
+
+                                <a class="button magnetic" href="#section_2">
+                                    <span>Our Story</span>
+                                    <div class="particles-field" id="particleField"></div>
+                                </a>
+
+                                <a class="btn custom-btn smoothscroll me-2 mb-2" href="#section_3"><strong>Check Menu</strong></a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="hero-slides"></div>
+                </section>
+
+            <!-- ------------------------------------------------------ About Section  ------------------------------------------------------ -->
+
+                <section class="about-section section-padding" id="section_2">
+                    <div class="section-overlay"></div>
+                    <div class="container">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6 col-12">
+                                <div class="ratio ratio-1x1">
+                                    <video autoplay="" loop="" muted="" class="custom-video" poster="">
+                                        <source src="{% static 'videos/pexels-mike-jones-9046237.mp4' %}" type="video/mp4">
+                                    </video>
+
+                                    <div class="about-video-info d-flex flex-column">
+                                        <h4 class="mt-auto">We Started in 2025.</h4>
+
+                                        <h4>Best Restaurant in Prayagraj</h4>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-5 col-12 mt-4 mt-lg-0 mx-auto">
+                                <em class="text-white">Morsel Restaurant</em>
+
+                                <h2 class="text-white mb-3">Morsel Restaurant</h2>
+
+                                <p class="text-white">The café had been in the town for as long as anyone could remember, and it had become a beloved institution among the locals.</p>
+
+                                <p class="text-white">The café was run by a friendly and hospitable couple, Mr. and Mrs. Johnson. Morsel Restaurant</p>
+
+                                <a href="#barista-team" class="button">
+                                    Meet Our Member
+                                </a>
+                                
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            <!-- ------------------------------------------------------ Staff Member Section  ------------------------------------------------------ -->
+
+                <section class="barista-section section-padding section-bg" id="barista-team">
+                    <div class="container">
+                        <div class="row justify-content-center">
+
+                            <div class="col-lg-12 col-12 text-center mb-4 pb-lg-2">
+                                <em class="text-white">Staff</em>
+
+                                <h2 class="text-white">Meet Our Members</h2>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 col-12 mb-4">
+                                <div class="team-block-wrap">
+                                    <div class="team-block-info d-flex flex-column">
+                                        <div class="d-flex mt-auto mb-3">
+                                            <h4 class="text-white mb-0">Steve</h4>
+
+                                            <p class="badge ms-4"><em>Boss</em></p>
+                                        </div>
+
+                                        <p class="text-white mb-0">Your favourite coffee daily lives tempor.</p>
+                                    </div>
+
+                                    <div class="team-block-image-wrap">
+                                        <img src="{% static 'images/team/portrait-elegant-old-man-wearing-suit.jpg' %}" class="team-block-image img-fluid" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 col-12 mb-4">
+                                <div class="team-block-wrap">
+                                    <div class="team-block-info d-flex flex-column">
+                                        <div class="d-flex mt-auto mb-3">
+                                            <h4 class="text-white mb-0">Sandra</h4>
+
+                                            <p class="badge ms-4"><em>Manager</em></p>
+                                        </div>
+
+                                        <p class="text-white mb-0">your favourite coffee daily lives.</p>
+                                    </div>
+
+                                    <div class="team-block-image-wrap">
+                                        <img src="{% static 'images/team/cute-korean-barista-girl-pouring-coffee-prepare-filter-batch-brew-pour-working-cafe.jpg' %}" class="team-block-image img-fluid" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 col-12 mb-4">
+                                <div class="team-block-wrap">
+                                    <div class="team-block-info d-flex flex-column">
+                                        <div class="d-flex mt-auto mb-3">
+                                            <h4 class="text-white mb-0">Jackson</h4>
+
+                                            <p class="badge ms-4"><em>Senior</em></p>
+                                        </div>
+
+                                        <p class="text-white mb-0">your favourite coffee daily lives.</p>
+                                    </div>
+
+                                    <div class="team-block-image-wrap">
+                                        <img src="{% static 'images/team/small-business-owner-drinking-coffee.jpg' %}" class="team-block-image img-fluid" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 col-12">
+                                <div class="team-block-wrap">
+                                    <div class="team-block-info d-flex flex-column">
+                                        <div class="d-flex mt-auto mb-3">
+                                            <h4 class="text-white mb-0">Michelle</h4>
+
+                                            <p class="badge ms-4"><em>Barista</em></p>
+                                        </div>
+
+                                        <p class="text-white mb-0">Your favourite coffee daily consectetur.</p>
+                                    </div>
+
+                                    <div class="team-block-image-wrap">
+                                        <img src="{% static 'images/team/smiley-business-woman-working-cashier.jpg' %}" class="team-block-image img-fluid" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            <!-- ------------------------------------------------------ Event Section  ------------------------------------------------------ -->
+
+                <section class="Event-section section-padding section-bg" id="section_4">
+                    <div class="container">
+                        <div class="row justify-content-center">
+
+                            <div class="col-lg-12 col-12 text-center mb-4 pb-lg-2">
+                                <em class="text-white">Reviews by Customers</em>
+
+                                <h2 class="text-white">Best Events</h2>
+                            </div>
+                            <div class="col lg-6 col 12">
+                        
+                        <div class="slider">
+                        <img id="slide" src="{% static 'images/slide/slider_image.jpg' %}" alt="Slideshow image" />
+                        <script>
+                            const images = [
+                                    "/static/images/slide/slider_image.jpg",
+                                    "/static/images/slide/slider_image2.jpg",
+                                    "/static/images/slide/slider_image3.jpg",
+                                    "/static/images/slide/slider_image4.jpg",
+                                    ];
+                                let index = 0;
+                                const slide = document.getElementById("slide");
+
+                                function changeSlide() {
+                                index = (index + 1) % images.length; 
+                                slide.src = images[index];
+ 
+                                }
+
+                                setInterval(changeSlide, 3000); 
+                        </script>
+                        </div>
+                            <div class="about-video-info d-flex flex-column">
+                                <h4 class="mt-auto text-center">Our Best Events</h4>
+
+                                <h4 class="mt-auto text-center">Best Restaurant in Prayagraj</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            <!-- ------------------------------------------------------ Message Section  ------------------------------------------------------ -->
+
+                <section class="contact-section section-padding" id="section_5">
+                    <div class="container">
+                        <div class="row">   
+
+                            <div class="col-lg-12 col-12">
+                                <em class="text-white">Say Hello</em>
+                                <h2 class="text-white mb-4 pb-lg-2">Contact</h2>
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <form action="#" method="post" class="custom-form contact-form" role="form">
+
+                                <div class="row">
+                                    
+                                    <div class="col-lg-6 col-12">
+                                        <label for="name" class="form-label">Name <sup class="text-danger">*</sup></label>
+
+                                        <input type="text" name="name" id="name" class="form-control" placeholder="Enter your name" required="">
+                                    </div>
+
+                                    <div class="col-lg-6 col-12">
+                                        <label for="email" class="form-label">Email Address</label>
+
+                                        <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control" placeholder="Jack@gmail.com" required="">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">How can we help?</label>
+
+                                        <textarea name="message" rows="4" class="form-control" id="message" placeholder="Message" required=""></textarea>
+                                        
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-5 col-12 mx-auto mt-3">
+                                    <button type="submit" class="form-control">Send Message</button>
+                                </div>
+                            </form>
+                            </div>
+
+                            <div class="col-lg-6 col-12 mx-auto mt-5 mt-lg-0 ps-lg-5">
+                                <iframe class="google-map" src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d1514.555989134979!2d81.84930170461774!3d25.463609669252026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x399aca96ee073c39%3A0x3cbfcf72a55750e1!2s55%2F23%2F3%2C%20Kamla%20Nehru%20Rd%2C%20Old%20Katra%2C%20Prayagraj%2C%20Uttar%20Pradesh%20211002!3m2!1d25.463865199999997!2d81.8514799!5e0!3m2!1sen!2sin!4v1758729686846!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+            <!-- ------------------------------------------------------ Footer  ------------------------------------------------------ -->
+
+                <footer class="site-footer">
+                    <div class="container">
+                        <div class="row">
+
+                            <div class="col-lg-4 col-12 me-auto">
+                                <em class="text-white d-block mb-4">Where to find us?</em>
+
+                                <strong class="text-white">
+                                    <i class="bi-geo-alt me-2"></i>
+                                    55/23/3, Kamla Nehru Rd, Old Katra, Prayagraj
+                                </strong>
+
+                                <ul class="social-icon mt-4">
+                                    <li class="social-icon-item">
+                                        <a href="#" class="social-icon-link bi-facebook">
+                                        </a>
+                                    </li>
+        
+                                    <li class="social-icon-item">
+                                        <a href="https://x.com/minthu" target="_new" class="social-icon-link bi-twitter">
+                                        </a>
+                                    </li>
+
+                                    <li class="social-icon-item">
+                                        <a href="#" class="social-icon-link bi-whatsapp">
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col-lg-3 col-12 mt-4 mb-3 mt-lg-0 mb-lg-0">
+                                <em class="text-white d-block mb-4">Contact</em>
+
+                                <p class="d-flex mb-1">
+                                    <strong class="me-2">Phone:</strong>
+                                    <a href="tel: 305-240-9671" class="site-footer-link">
+                                        (+91) 
+                                        8795475784
+                                    </a>
+                                </p>
+
+                                <p class="d-flex">
+                                    <strong class="me-2">Email:</strong>
+
+                                    <a href="mailto:info@yourgmail.com" class="site-footer-link">
+                                        morsel@gmai.com
+                                    </a>
+                                </p>
+                            </div>
+
+                            <div class="col-lg-5 col-12">
+                                <em class="text-white d-block mb-4">Opening Hours.</em>
+
+                                <ul class="opening-hours-list">
+                                    <li class="d-flex">
+                                        Monday - Friday
+                                        <span class="underline"></span>
+
+                                        <strong>9:00 - 18:00</strong>
+                                    </li>
+
+                                    <li class="d-flex">
+                                        Saturday
+                                        <span class="underline"></span>
+
+                                        <strong>11:00 - 16:30</strong>
+                                    </li>
+
+                                    <li class="d-flex">
+                                        Sunday
+                                        <span class="underline"></span>
+
+                                        <strong>Closed</strong>
+                                    </li>
+                                </ul>
+                            </div>
+                    </div>
+                </footer>
+            </main>
+
+        <script src="{%static 'js/jquery.min.js' %}"></script>
+        <script src="{% static 'js/bootstrap.min.js' %}"></script>
+        <script src="{% static 'js/jquery.sticky.js' %}"></script>
+        <script src="{% static 'js/click-scroll.js' %}"></script>
+        <script src="{% static 'js/vegas.min.js' %}"></script>
+        <script src="{% static 'js/custom.js' %}"></script>
+        <script src="{% static 'js/button.js' %}"></script>
+        
+    </body>
+</html>

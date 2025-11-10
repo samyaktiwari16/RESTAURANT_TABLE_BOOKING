@@ -1,0 +1,184 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu-Page</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,400;0,600;0,700;1,200;1,700&display=swap" rel="stylesheet">
+            
+        <link href="{%static 'css/bootstrap.min.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/bootstrap-icons.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/vegas.min.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/tooplate-barista.css' %}" rel="stylesheet">
+
+        <link href="{% static 'css/menu.css' %}" rel="stylesheet">
+
+</head>
+<body class="menu-page pt-5">
+
+    <nav class="navbar navbar-expand-lg">                
+        <div class="container">
+            <img src="{% static 'images/coffee-beans.png' %}" alt="Morsel Logo" height="30" class="me-2">
+            <a class="navbar-brand d-flex align-items-center" href="{% url 'index' %}">
+                Morsel Restaurant
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-lg-auto">
+                    <li class="nav-item">
+                        <a class="nav-link click-scroll" href="{% url 'index' %}#section_1">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link click-scroll" href="{% url 'index' %}#section_2">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link click-scroll" href="#">Our Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link click-scroll" href="{% url 'index' %}#section_4">Best Events</a>
+                    </li>
+
+                    <li class="nav-item"> 
+                        <a class="nav-link click-scroll" href="{% url 'index' %}#section_5">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="ms-lg-3">
+                    <a class="btn custom-btn custom-border-btn" href="{% url 'reservation' %}">
+                        Reservation
+                        <i class="bi-arrow-up-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav> 
+
+<!-- ----------------------------------------   Menu Section   ------------------------------------------------------------ -->
+
+    <div class="container mt-5">
+        <div class="row">
+            {% for category in categories %}
+            {% for item in category.items.all %}
+                <div class="col-md-4 mb-4">
+                <div class="aesthetic-card">
+                    <div class="card-image">
+                    <img src="{% if item.image %}{{ item.image.url }}{% else %}https://via.placeholder.com/400x300{% endif %}"
+                        alt="{{ item.name }}">
+                    </div>
+                    <div class="card-content">
+                    <h3 class="card-title">{{ item.name }} <br> {{ category.name }}</h3>
+                    <h5 class="card-price"><strong>₹{{ item.price }}</strong></h5>
+                    <a href="#" class="card-btn">Get Now</a>
+                    </div>
+                </div>
+                </div>
+            {% endfor %}
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- ------------------------------------------------------ Footer  ------------------------------------------------------ -->
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-4 col-12 me-auto">
+                    <em class="text-white d-block mb-4">Where to find us?</em>
+
+                    <strong class="text-white">
+                        <i class="bi-geo-alt me-2"></i>
+                        55/23/3, Kamla Nehru Rd, Old Katra, Prayagraj
+                    </strong>
+
+                    <ul class="social-icon mt-4">
+                        <li class="social-icon-item">
+                            <a href="#" class="social-icon-link bi-facebook">
+                            </a>
+                        </li>
+
+                        <li class="social-icon-item">
+                            <a href="https://x.com/minthu" target="_new" class="social-icon-link bi-twitter">
+                            </a>
+                        </li>
+
+                        <li class="social-icon-item">
+                            <a href="#" class="social-icon-link bi-whatsapp">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-12 mt-4 mb-3 mt-lg-0 mb-lg-0">
+                    <em class="text-white d-block mb-4">Contact</em>
+
+                    <p class="d-flex mb-1">
+                        <strong class="me-2">Phone:</strong>
+                        <a href="tel: 305-240-9671" class="site-footer-link">
+                            (+91) 
+                            8795475784
+                        </a>
+                    </p>
+
+                    <p class="d-flex">
+                        <strong class="me-2">Email:</strong>
+
+                        <a href="mailto:info@yourgmail.com" class="site-footer-link">
+                            morsel@gmai.com
+                        </a>
+                    </p>
+                </div>
+
+
+                <div class="col-lg-5 col-12">
+                    <em class="text-white d-block mb-4">Opening Hours.</em>
+
+                    <ul class="opening-hours-list">
+                        <li class="d-flex">
+                            Monday - Friday
+                            <span class="underline"></span>
+
+                            <strong>9:00 - 18:00</strong>
+                        </li>
+
+                        <li class="d-flex">
+                            Saturday
+                            <span class="underline"></span>
+
+                            <strong>11:00 - 16:30</strong>
+                        </li>
+
+                        <li class="d-flex">
+                            Sunday
+                            <span class="underline"></span>
+
+                            <strong>Closed</strong>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </footer>
+
+
+
+</body>
+</html>

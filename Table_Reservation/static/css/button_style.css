@@ -1,0 +1,98 @@
+
+.button {
+  position: relative;
+  padding: 1.5rem 3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #180f0f;
+  background: rgb(243, 184, 35);
+  border: none;
+  border-radius:20px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 2s ease;
+  min-width: 200px;
+  z-index: 1;
+}
+
+
+/* Magnetic Field Button */
+.magnetic {
+  background: #f4b626;
+  border: none;
+  overflow: visible;
+  border-radius: 20px;
+  width: 80px;
+  height:70px;
+}
+
+.particles-field {
+  position: absolute;
+  inset: -100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #fdfcf9;
+  border-radius: 50%;
+}
+
+.magnetic:hover .particles-field {
+  opacity: 1;
+}
+
+@keyframes particleFloat {
+  0% { transform: translate(var(--x), var(--y)) scale(0); }
+  50% { transform: translate(calc(var(--x) * -1), calc(var(--y) * -1)) scale(1); }
+  100% { transform: translate(var(--x), var(--y)) scale(0); }
+}
+
+/*# sourceMappingURL=button_style.css.map */
+
+
+.menu {
+  position: relative;
+  border: none;
+  border-radius:20px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 2s ease;
+  min-width: 200px;
+  z-index: 1;
+}
+
+
+/* Magnetic Field Button */
+.container {
+
+  border: none;
+  overflow: visible;
+}
+
+.particles-field {
+  position: absolute;
+  inset: -100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+
+.container:hover .particles-field {
+  opacity: 1;
+}
+
+@keyframes particleFloat {
+  0% { transform: translate(var(--x), var(--y)) scale(0); }
+  50% { transform: translate(calc(var(--x) * -1), calc(var(--y) * -1)) scale(1); }
+  100% { transform: translate(var(--x), var(--y)) scale(0); }
+}

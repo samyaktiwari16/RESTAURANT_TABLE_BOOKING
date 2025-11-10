@@ -1,0 +1,16 @@
+.env
+stripe
+__pycache__
+db.sqlite3
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
