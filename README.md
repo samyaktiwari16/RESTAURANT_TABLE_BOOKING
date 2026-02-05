@@ -1,3 +1,5 @@
+<img width="1908" height="898" alt="Screenshot 2025-11-16 104353" src="https://github.com/user-attachments/assets/07dfd810-db50-43a5-aed8-ca24efaac4a1" />
+
 <h1>Restuarant_Table_Booking</h1>
 <p>Restaurant Table Booking is web app platform which allow any user to book table in restaurant.</p>
 <p>Users do not need to register.</p>
